@@ -1,6 +1,6 @@
 {
   "name": "file-mime-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reads file header bytes and matches them against built-in signatures to find the MIME type.",
   "type": "module",
   "main": "src/index.js",
